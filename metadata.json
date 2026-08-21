@@ -1,0 +1,8 @@
+{
+  "name": "Folfa Maria - Masaj Terapeutic",
+  "description": "Site de prezentare interactiv și sistem de programări online pentru Folfa Maria, tehnician maseur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
